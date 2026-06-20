@@ -1,0 +1,113 @@
+
+
+/* Estilos para la barra de navegación */
+nav {
+  background: rgb(22,22,22);
+  background: linear-gradient(90deg, rgba(22,22,22,1) 0%, rgba(5,0,98,1) 24%, rgba(84,0,159,1) 100%);
+  color: #fff;
+  font-size: 18px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80px; /* Aumenta la altura */
+  z-index: 3;
+  display: flex; /* Para centrar el contenido */
+  align-items: center; /* Para centrar verticalmente */
+  justify-content: space-around; /* Para centrar horizontalmente y espaciar los elementos */
+  padding: 0 20px; /* Espacio adicional en los lados */
+  
+}
+
+/* Estilos para la lista de elementos del menú */
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+}
+
+.menu-lateral li{
+  list-style: none;
+  padding: 14px 14px 14px 0px;
+  margin: 1px;
+}
+
+.logo{
+  text-align: center;
+  padding: 10px 0px;
+  background-color: #161616;
+  border-radius: 0px 0px 40px 40px;
+  margin-bottom: 5px;
+  border-bottom: #e2ffb2 1px solid;
+}
+
+/* Estilos para los enlaces */
+.enlace {
+  display: block;
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  transition: all 500ms ease;
+  padding: 15px;
+  margin: -15px 0px;
+  border-left: #ff660000 2px solid;
+  border-bottom: #a0a0a0 1px dashed;
+}
+
+.active {
+  background-color: #3498db; 
+  color: #e2ffb2; 
+  font-weight: bold;
+}
+
+.enlace:hover {
+  color: #9ae7ff;
+  background-color: #cf0034;
+  border-radius: 0px 50px 50px 0px;
+  border-left: #ff6600 2px solid;
+  width: auto;
+}
+
+/* Estilos para el contenido de las páginas */
+.content {
+  margin-top: 60px;
+  padding: 20px;
+  background-color: #f9f9f9;
+  min-height: calc(100vh - 60px);
+}
+
+ /**Cuerpo organización*/
+
+ .nombre-nav{
+  display: flex;
+  align-items: center;
+}
+
+.nombre-nav img{
+  width: 50px;
+  height: 50px;
+  padding: 0px 5px;
+}
+
+.enlace_salir, .enlace_salir_lateral{
+  color: #dbe3e6;
+  background-color: #cf0034;
+  border-radius: 5px;
+  margin: 12px 8px;
+  padding: 7px;
+  transition: all 500ms ease;
+  text-decoration: none;
+}
+
+.enlace_salir:hover, .enlace_salir_lateral:hover{
+  background-color: #54009f;
+}
+
+.cerrar_sesion{
+  display: flex;
+  align-items: center;
+}

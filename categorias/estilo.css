@@ -1,0 +1,13 @@
+
+
+.container-table{
+    grid-template-columns: 60px 180px 180px 350px;
+}
+
+.table_productos{
+    grid-template-columns: 80px 130px 160px 110px 90px 90px 90px 250px;
+}
+
+.conteiner_title{
+    text-align: center;
+}

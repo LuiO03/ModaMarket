@@ -1,0 +1,122 @@
+@media (max-width: 375px){
+	.container_read{
+		width: 45vh;
+		overflow: scroll;
+		border: #54009f 1px solid;
+	}
+}
+
+@media (max-width: 640px){
+
+	.container_read{
+		width: 35vh;
+		overflow: scroll;
+		border: #54009f 1px solid;
+	}
+
+	nav{
+		position: absolute;
+	}
+
+	.nombre-nav{
+		position: absolute;
+		top: -300px;
+	}
+
+	.menu-lateral{
+		z-index: 4;
+		position: fixed;
+		margin-top: 0px;
+		margin-right: 20px;
+		transform: translateX(-250px);
+	}
+	
+	.menu-lateral.show{
+		transform: translateX(0px);
+		transition: transform 0.5s ease-in-out;
+	}
+
+	.menu-fixed{
+		height: 120vh;
+	}
+
+	.menu_btn{
+		position: absolute;
+		right: 35px;
+		top: 12px;
+	}
+
+	.menu-fixed{
+		position: fixed;
+	}
+	
+
+	/* ESpacio de información del sistema*/
+	.conteiner-espacio{
+		display: grid;
+		grid-template-columns: 1fr;
+	}
+
+	.contenido{
+		margin: 90px 20px;
+		padding: 10px;
+	}
+
+	.container-table{
+		grid-auto-rows: 35px;
+		border: none;
+	}
+
+	.conteiner_title{
+		display: flex;
+		text-align: center;
+		justify-content: center;
+		align-items: center;
+	}
+
+	.search-container{
+		width: 300px;
+		margin: 20px auto;
+		font-size: 12px;
+	}
+
+	#search{
+		width: 100%;
+	}
+
+	/*ventana actualizar*/
+
+	.form_actualizar{
+		grid-template-columns: 1fr ;
+		margin: 8%;
+	}
+
+
+	.apartado_producto, .apartado_cliente{
+		grid-template-columns: 1fr;
+	}
+
+	.operaciones{
+		width: 100%;
+    	flex-direction: column;
+	}
+
+	.botones_fixed{
+		right: -10px;
+		top: 100px;
+		padding: 10px;
+	}
+
+	.container_form{
+		grid-template-columns: 1fr 1fr;
+		padding: 15px;
+	}
+
+	dialog{
+		font-size: 14px;
+		position: fixed;
+  		top: -40%;
+		width: 80%;
+	}
+	
+}	

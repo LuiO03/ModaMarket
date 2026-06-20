@@ -1,0 +1,244 @@
+body{
+  background-color: #fff;
+  font-family: arial;
+  margin: 0px;
+  padding: 0px;
+}
+
+nav {
+  background: rgb(22,22,22);
+  background: linear-gradient(90deg, rgba(22,22,22,1) 0%, rgba(5,0,98,1) 24%, rgba(84,0,159,1) 100%);
+  color: #fff;
+  font-size: 18px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  z-index: 1000;
+  display: flex; 
+  align-items: center; 
+  justify-content: space-between; 
+  padding: 0 20px;
+  justify-content: space-around;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+}
+
+li {
+  margin: 0 20px;
+}
+
+.enlace_salir, .enlace_salir_lateral{
+  color: #dbe3e6;
+  background-color: #cf0034;
+  border-radius: 5px;
+  margin: 12px 8px;
+  padding: 7px;
+  transition: all 500ms ease;
+  text-decoration: none;
+}
+
+.enlace_salir:hover, .enlace_salir_lateral:hover{
+  background-color: #54009f;
+}
+
+  /**Estilos para el login*/
+
+  .espacio-principal{
+    margin-top: 100px;
+  }
+
+  .conteiner-mensaje{
+    
+    text-align: center;
+  }
+
+  .cuerpo{
+    background: url("img/fondoLogin.jpg")no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .fondo{
+    display: flex;
+    flex-direction: row;
+    background-color: rgba(255, 255, 255, 0.5);
+    border: #ffffff solid 1px;
+    backdrop-filter: blur(6px);
+    z-index: 2;
+  }
+
+  .presentacion{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .presentacion p{
+    padding: 10px 30px;
+    margin: 10px;
+  }
+
+  .form-content{
+    background-color: #fff;
+    width: 300px;
+    padding: 20px;
+  }
+
+  .form-usuario-logo{
+    text-align: center;
+  }
+
+  .form-usuario-logo img{
+    width: 120px;
+    padding: 13px;
+  }
+  
+  .form-title{
+    text-align: center;
+  }
+
+  .form-login{
+    display: flex;
+    flex-direction: column;
+  }
+
+  .container_label{
+    padding-left: 10px;
+  }
+  
+  .form-element{
+    padding: 10px;
+    margin: 10px;
+  }
+
+  .form-submit{
+    padding: 10px;
+    width: 200px;
+    background: #C90032;
+    color: #fff;
+    margin: 10px auto;
+    border-radius: 20px;
+    transition: all 0.5s ease;
+    border: #0b0043 solid 1px;
+    cursor: pointer;
+  }
+
+  .form-submit:hover{
+    background: #54009f;
+  }
+
+  /**Cuerpo organización*/
+  .menu-lateral{
+    display: block;
+  }
+
+  .nombre-nav{
+    display: flex;
+    align-items: center;
+    
+  }
+
+  .nombre-nav img{
+    width: 50px;
+    height: 50px;
+    padding: 0px 5px;
+    
+  }
+
+  /**cuerpo*/
+  .conteiner-opciones{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    margin: 0px 60px ;
+    text-align: center;
+  }
+
+  .opcion{
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    margin: 10px;
+    padding: 20px 10px 9px 7px;
+    list-style: none;
+    text-decoration: none;
+    border-radius: 10px;
+    border: solid rgb(114, 114, 114) 3px;
+  }
+  
+  .opcion:hover{
+    border: #54009f solid 3px;
+    background: #ececec;
+  }
+
+  .opcion-imagen img{
+    width: 90px;
+  }
+
+  .opcion-titulo{
+    padding: 10px;
+    color: black;
+  }
+
+  .opcion-descripcion{
+    padding: 0px 10px  ;
+    color: #747474;
+  }
+
+  @media (max-width: 640px){
+    .fondo{
+      flex-direction: column;
+    }
+  
+    .presentacion{
+      position: absolute;
+    }
+  
+    .presentacion p, .presentacion h2, .presentacion div{
+      position: none;
+    }
+
+    .conteiner-opciones{
+      grid-template-columns: 1fr 1fr;
+      margin: 0px 6px ;
+      font-size: 13px;
+    }
+
+    .opcion{
+      margin: 10px;
+      padding: 15px 5px 4px 2px;
+    }
+
+    .opcion-imagen img{
+      width: 60px;
+    }
+
+    .nombre-nav, .logo{
+      position: absolute;
+      top: -1000px;
+    }
+
+    .cuerpo{
+      width: 100%;
+      align-items: flex-start;
+      margin-top: 20px;
+    }
+
+    .form-content{
+      z-index: 40;
+      background-color: #fff;
+      width: 300px;
+      padding: 20px;
+    }
+  
+  }

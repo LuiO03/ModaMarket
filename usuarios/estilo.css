@@ -1,0 +1,5 @@
+
+
+.container-table {
+    grid-template-columns: 60px 140px 140px 140px 140px 220px;
+}  
